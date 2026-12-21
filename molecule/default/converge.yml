@@ -4,4 +4,4 @@
   #become: true
 
   roles:
-    - role: geerlingguy.repo-epel
+    - role: fnndsc.epel
