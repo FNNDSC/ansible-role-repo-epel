@@ -2,6 +2,7 @@
 dependencies: []
 
 galaxy_info:
+  namespace: fnndsc
   role_name: epel
   description: EPEL repository for CentOS-like distros.
   author: Jennings Zhang
